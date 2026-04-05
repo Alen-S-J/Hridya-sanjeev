@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <circle cx="64" cy="64" r="60" fill="#EAF7ED"/>
+  <text x="44" y="92" font-size="64" font-family="sans-serif" font-weight="bold" fill="#2E7D32">H</text>
+  <path d="M64 40 L64 20 M64 20 L60 28 M64 20 L68 28" stroke="#388E3C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 60 L90 40 M90 40 L86 48 M90 40 L94 48" stroke="#43A047" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 60 L38 40 M38 40 L34 48 M38 40 L42 48" stroke="#43A047" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
